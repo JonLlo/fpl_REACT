@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net9.0": {
       "coverlet.collector/6.0.2": {
@@ -2773,19 +2773,19 @@
     ]
   },
   "packageFolders": {
-    "/Users/jonnylloyd/.nuget/packages/": {}
+    "/Users/jonathan.lloyd/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/jonnylloyd/JonathanLloydFplTeam/ServerTests/ServerTests.csproj",
+      "projectUniqueName": "/Users/jonathan.lloyd/Desktop/FPL/FPL_TWO/ServerTests/ServerTests.csproj",
       "projectName": "ServerTests",
-      "projectPath": "/Users/jonnylloyd/JonathanLloydFplTeam/ServerTests/ServerTests.csproj",
-      "packagesPath": "/Users/jonnylloyd/.nuget/packages/",
-      "outputPath": "/Users/jonnylloyd/JonathanLloydFplTeam/ServerTests/obj/",
+      "projectPath": "/Users/jonathan.lloyd/Desktop/FPL/FPL_TWO/ServerTests/ServerTests.csproj",
+      "packagesPath": "/Users/jonathan.lloyd/.nuget/packages/",
+      "outputPath": "/Users/jonathan.lloyd/Desktop/FPL/FPL_TWO/ServerTests/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/Users/jonnylloyd/.nuget/NuGet/NuGet.Config"
+        "/Users/jonathan.lloyd/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -2795,10 +2795,11 @@
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {
-            "/Users/jonnylloyd/JonathanLloydFplTeam/server/server.csproj": {
-              "projectPath": "/Users/jonnylloyd/JonathanLloydFplTeam/server/server.csproj"
+            "/Users/jonathan.lloyd/Desktop/FPL/FPL_TWO/server/server.csproj": {
+              "projectPath": "/Users/jonathan.lloyd/Desktop/FPL/FPL_TWO/server/server.csproj"
             }
           }
         }
@@ -2813,10 +2814,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "dependencies": {
           "FluentAssertions": {
@@ -2855,12 +2857,22 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[9.0.16, 9.0.16]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[9.0.16, 9.0.16]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/10.0.300/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

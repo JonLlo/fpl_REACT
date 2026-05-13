@@ -10,9 +10,9 @@ import {
   LabelList,
   CartesianGrid,
 } from "recharts";
-import Arsenal from '../img/Arsenal.png';
-import Chelsea from '../img/Chelsea.png';
-import Liverpool from '../img/Liverpool.png';
+import Arsenal from '../img/arsenal.png';
+import Chelsea from '../img/chelsea.png';
+import Liverpool from '../img/liverpool.png';
 import England from '../img/England.png';
 import Spurs from '../img/Spurs.png';
 import CrystalPalace from '../img/CrystalPalace.png';
